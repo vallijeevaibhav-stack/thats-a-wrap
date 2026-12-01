@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:5000/api";
+const API = "https://thats-a-wrap-kn2b.onrender.com/api";
 const IMG = "https://image.tmdb.org/t/p/w500";
 
 const LANGUAGES = [
